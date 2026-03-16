@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    
+}
+#container{
+    height: 200px;
+    width:300px;
+    background-color: yellow;
+    position: relative;
+}
+
+#firstbox  {
+    height:85px;
+    width:85px;
+    background-color: blue;
+    position: absolute;
+}
+
+#thirdbox{
+height:85px;
+    width:85px;
+    background-color: blue;
+    position:absolute;
+    bottom: 0px;
+    left:0px;
+
+}
+#secondbox{
+    height:85px;
+    width:170px;
+     background-color: blue;
+     position:absolute;
+     right:0px;
+}
+#fourthbox{
+    height:85px;
+    width:170px;
+     background-color: blue;
+     position:absolute;
+     right:0px;
+     bottom: 0px;
+}

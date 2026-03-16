@@ -1,0 +1,40 @@
+#container{
+    height:300px;
+    width:400px;
+    position: relative;
+    background-color: white;
+}
+*{
+    background-color: black;
+}
+
+#first-red{
+    height:100px;
+    width:400px;
+    background-color: red;
+}
+#second-red{
+    height:100px;
+    width:400px;
+    background-color: red;
+    position: absolute;
+    left:0px;
+    bottom: 0px;
+}
+#blue{
+     height:100px;
+     width:400px;
+     background-color: blue;
+     position: absolute;
+     top:100px;
+
+}
+#circle{
+    height:80px;
+    width:80px;
+    background-color:white;
+    border-radius:50%;
+    position:absolute;
+    top:10px;
+    left:160px;
+}
